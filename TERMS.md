@@ -17,6 +17,3 @@ The developer shall not be liable for any loss of data or damages arising from u
 
 6. Changes
 These Terms may be updated without prior notice.
-
-Contact:
-NoHitCreations
